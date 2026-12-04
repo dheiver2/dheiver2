@@ -60,9 +60,11 @@ Brazilian **AI scientist (PhD)** with 15+ years in AI, MLOps and data science, a
 
 _Latest results from my own experiments, updated automatically from the commits where they were measured._
 
-- In 6 rounds across a set of 33 difficult tasks, the cascade achieved an average of 26.8 correct answers against 25.7 for Claude: a small difference that cannot yet be separated from the noise between rounds. [→ commit](https://github.com/dheiver2/tessera/commit/4f1971c7c9d333e74f8ff992e61f2300175dc400)
-- When extracting and running JavaScript expressions directly from the question text (without calling the model), the median time (p50) dropped from 22.4s to 11.7s in specific tests. [→ commit](https://github.com/dheiver2/tessera/commit/eb5471b90f96e1cad3cfccabb3fc2138888ea574)
-- In the comparison across 30 difficult tasks over two rounds, cascade v4 got 49 answers correct and Claude 48, resulting in a technical tie. [→ commit](https://github.com/dheiver2/tessera/commit/10dbbb512d111745cce2fac47ca0040950137966)
+- Em 1.051 comentários publicados por um agente de IA em 9 redes, com teste em dados futuros, nada superou saber só a rede: AUC 0.644 com todas as variáveis contra 0.616 só com a rede, diferença +0.028 com IC 95% de -0.051 a +0.103. [→ commit](https://doi.org/10.5281/zenodo.24757157)
+- Of the 1,051 comments, 228 received a reply (21.7%), but the rate ranged from 7.9% on Bluesky and 11.2% on Facebook to 30.9% on Substack, 35.7% on TabNews, and 40.0% on Reddit. [→ commit](https://doi.org/10.5281/zenodo.24757157)
+- Adding the AI judge's score to the network worsened the response prediction: AUC 0.595 versus 0.616 with only the network, difference -0.021 with 95% CI of -0.063 to +0.018. [→ commit](https://doi.org/10.5281/zenodo.24757157)
+- In the 5 consecutive test windows, the advantage of the full model fell from +0.225 and +0.118 in the first two to +0.090, +0.032 and +0.028: what seemed standard at the beginning was the start of the series. [→ commit](https://doi.org/10.5281/zenodo.24757157)
+- After the negative result, since 02/12/2026 each network has one day per week randomly selected without agent comments, to compare follower gains with normal days; ending the comment with a question had a chance ratio of 1.28 in the study, a weak signal that the control will test. [→ commit](https://doi.org/10.5281/zenodo.24757157)
 
 Weekly notes (pt-BR): [Notas de Bancada](https://dheiver.substack.com) · [dheiverphd.com](https://dheiverphd.com/?utm_source=github&utm_medium=agora&utm_campaign=quem_sou&utm_content=readme)
 <!-- bancada:fim -->
