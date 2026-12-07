@@ -60,11 +60,11 @@ Brazilian **AI scientist (PhD)** with 15+ years in AI, MLOps and data science, a
 
 _Latest results from my own experiments, updated automatically from the commits where they were measured._
 
+- Codemode achieved 119 hits against 107 from cascade v4 in four rounds, with a statistically significant difference (p = 0.036). [→ commit](https://github.com/dheiver2/tessera/commit/b78e092e0060951053b4b4d76b5e643b1c32790b)
+- The 'lean' version of Hermes reduced the request size from 17.2k to 4.9k tokens, eliminating memory and skills from the prompt. [→ commit](https://github.com/dheiver2/tessera/commit/4afdeb3dc0c999e89f18333ccc4234da3df34436)
+- In four rounds of 33 tasks, the codemode agent scored 119 correct against 105 from Claude Code, with 22 wins and 8 losses per task (p = 0.016). [→ commit](https://github.com/dheiver2/tessera/commit/b78e092e0060951053b4b4d76b5e643b1c32790b)
 - Em 1.051 comentários publicados por um agente de IA em 9 redes, com teste em dados futuros, nada superou saber só a rede: AUC 0.644 com todas as variáveis contra 0.616 só com a rede, diferença +0.028 com IC 95% de -0.051 a +0.103. [→ commit](https://doi.org/10.5281/zenodo.24757157)
 - Of the 1,051 comments, 228 received a reply (21.7%), but the rate ranged from 7.9% on Bluesky and 11.2% on Facebook to 30.9% on Substack, 35.7% on TabNews, and 40.0% on Reddit. [→ commit](https://doi.org/10.5281/zenodo.24757157)
-- Adding the AI judge's score to the network worsened the response prediction: AUC 0.595 versus 0.616 with only the network, difference -0.021 with 95% CI of -0.063 to +0.018. [→ commit](https://doi.org/10.5281/zenodo.24757157)
-- In the 5 consecutive test windows, the advantage of the full model fell from +0.225 and +0.118 in the first two to +0.090, +0.032 and +0.028: what seemed standard at the beginning was the start of the series. [→ commit](https://doi.org/10.5281/zenodo.24757157)
-- After the negative result, since 02/12/2026 each network has one day per week randomly selected without agent comments, to compare follower gains with normal days; ending the comment with a question had a chance ratio of 1.28 in the study, a weak signal that the control will test. [→ commit](https://doi.org/10.5281/zenodo.24757157)
 
 Weekly notes (pt-BR): [Notas de Bancada](https://dheiver.substack.com) · [dheiverphd.com](https://dheiverphd.com/?utm_source=github&utm_medium=agora&utm_campaign=quem_sou&utm_content=readme)
 <!-- bancada:fim -->
